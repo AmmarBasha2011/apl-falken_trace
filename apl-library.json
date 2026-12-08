@@ -1,0 +1,20 @@
+{
+  "name": "falken_trace",
+  "package": "falken-trace",
+  "version": "1.0.0",
+  "title": "مكتبة falken_trace — مكتبة falken_trace للغة APL للغة APL",
+  "description": "مكتبة falken_trace للغة APL. كلمات عربية للغة APL تلف حزمة falken_trace.",
+  "entry": "falken_trace_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "falken-trace"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "falken_trace"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-falken_trace"
+}
