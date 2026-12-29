@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة falken_trace للغة APL
 
 مكتبة falken_trace للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `falken_trace`.
